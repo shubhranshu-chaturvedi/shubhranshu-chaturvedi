@@ -1,4 +1,4 @@
-![Banner](banner.svg)
+![Banner](banner.svg?v=2)
 
 ## About
 Integrated M.Sc. Biochemistry graduate (Central University of Rajasthan, 2026). I combine wet-lab molecular biology with bioinformatics, and I am building my machine learning skills on biological data.
