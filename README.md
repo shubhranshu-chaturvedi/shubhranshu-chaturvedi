@@ -1,9 +1,24 @@
 ![Banner](banner.svg)
 
-Integrated M.Sc. Biochemistry graduate (Central University of Rajasthan, 2026) working across the wet lab and computational analysis of omics data.
+## About
+Integrated M.Sc. Biochemistry graduate (Central University of Rajasthan, 2026). I combine wet-lab molecular biology with bioinformatics, and I am building my machine learning skills on biological data.
 
-## Research interests
-Host-pathogen biology · Antimicrobial resistance · Non-coding RNA · Machine learning in biology
+**Interests:** Host-pathogen biology · Antimicrobial resistance · Non-coding RNA · Biomedical image analysis
+
+## Toolbox
+![Python](https://img.shields.io/badge/Python-6b0f24?style=for-the-badge&logo=python&logoColor=white) ![R](https://img.shields.io/badge/R-6b0f24?style=for-the-badge&logo=r&logoColor=white) ![Bash](https://img.shields.io/badge/Bash-6b0f24?style=for-the-badge&logo=gnubash&logoColor=white) ![Linux](https://img.shields.io/badge/Linux-6b0f24?style=for-the-badge&logo=linux&logoColor=white) ![scikit-learn](https://img.shields.io/badge/scikit--learn-6b0f24?style=for-the-badge&logo=scikitlearn&logoColor=white) ![Galaxy](https://img.shields.io/badge/Galaxy-6b0f24?style=for-the-badge)
+
+**Bioinformatics:** RNA-seq, differential expression, genome assembly (in progress)
+
+**Laboratory:** qPCR, Western blotting, cell culture
+
+## Featured learning project
+### [Blood cell classifier with confidence-based review](https://github.com/shubhranshu-chaturvedi/blood-cell-classifier)
+A small CNN (PyTorch) on the public BloodMNIST dataset, built with AI guidance.
+
+| Test balanced accuracy | Images accepted at 90% confidence | Accuracy on accepted |
+|:---:|:---:|:---:|
+| **0.881** | **63%** | **99.2%** |
 
 ## Research experience
 | Area | Work |
@@ -12,13 +27,3 @@ Host-pathogen biology · Antimicrobial resistance · Non-coding RNA · Machine l
 | Genomics | Short- and long-read genome assembly workflows (in progress) |
 | Biosensors | Nanomaterials at IIT (BHU); co-authored review in *Bioelectrochemistry* |
 | Metabolomics | LC-MS metabolite profiling of soil bacteria |
-
-## Technical skills
-| | |
-|---|---|
-| Computational | Python, R, Bash/Linux, Galaxy, RNA-seq tools, scikit-learn |
-| Laboratory | qPCR, Western blotting, cell culture |
-
-## Learning projects
-- Blood cell image classifier with confidence-based review
-- Kyphosis classification (guided, Coursera)
