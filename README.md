@@ -1,20 +1,23 @@
-# Shubhranshu Shekhar Chaturvedi
-Integrated M.Sc. Biochemistry, Central University of Rajasthan (2026).
-I work across the wet lab and computational analysis of omics data.
+![Banner](banner.svg)
 
-## Interests
-Host-pathogen biology, antimicrobial resistance, non-coding RNA, machine learning in biology
+Integrated M.Sc. Biochemistry graduate (Central University of Rajasthan, 2026) working across the wet lab and computational analysis of omics data.
 
-## Experience
-- Master's thesis: host gene expression during bacterial infection (RNA-seq, qPCR)
-- Genome assembly workflows with short and long reads (in progress)
-- Nanomaterials for biosensors, IIT (BHU); co-authored review in Bioelectrochemistry
-- LC-MS metabolite profiling of soil bacteria
+## Research interests
+Host-pathogen biology · Antimicrobial resistance · Non-coding RNA · Machine learning in biology
 
-## Skills
-Python, R, Bash/Linux, Galaxy, RNA-seq tools, scikit-learn
+## Research experience
+| Area | Work |
+|---|---|
+| Master's thesis | Host gene expression during bacterial infection (RNA-seq, qPCR) |
+| Genomics | Short- and long-read genome assembly workflows (in progress) |
+| Biosensors | Nanomaterials at IIT (BHU); co-authored review in *Bioelectrochemistry* |
+| Metabolomics | LC-MS metabolite profiling of soil bacteria |
 
-qPCR, Western blotting, cell culture
+## Technical skills
+| | |
+|---|---|
+| Computational | Python, R, Bash/Linux, Galaxy, RNA-seq tools, scikit-learn |
+| Laboratory | qPCR, Western blotting, cell culture |
 
 ## Learning projects
 - Blood cell image classifier with confidence-based review
