@@ -1,16 +1,21 @@
-## Hi there 👋
+# Shubhranshu Shekhar Chaturvedi
+Integrated M.Sc. Biochemistry, Central University of Rajasthan (2026).
+I work across the wet lab and computational analysis of omics data.
 
-<!--
-**shubhranshu-chaturvedi/shubhranshu-chaturvedi** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## Interests
+Host-pathogen biology, antimicrobial resistance, non-coding RNA, machine learning in biology
 
-Here are some ideas to get you started:
+## Experience
+- Master's thesis: host gene expression during bacterial infection (RNA-seq, qPCR)
+- Genome assembly workflows with short and long reads (in progress)
+- Nanomaterials for biosensors, IIT (BHU); co-authored review in Bioelectrochemistry
+- LC-MS metabolite profiling of soil bacteria
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Skills
+Python, R, Bash/Linux, Galaxy, RNA-seq tools, scikit-learn
+
+qPCR, Western blotting, cell culture
+
+## Learning projects
+- Blood cell image classifier with confidence-based review
+- Kyphosis classification (guided, Coursera)
