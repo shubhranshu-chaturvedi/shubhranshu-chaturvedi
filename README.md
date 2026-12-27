@@ -12,13 +12,16 @@ Integrated M.Sc. Biochemistry graduate (Central University of Rajasthan, 2026). 
 
 **Laboratory:** qPCR, Western blotting, cell culture
 
-## Featured learning project
+## Learning projects
 ### [Blood cell classifier with confidence-based review](https://github.com/shubhranshu-chaturvedi/blood-cell-classifier)
 A small CNN (PyTorch) on the public BloodMNIST dataset.
 
 | Test balanced accuracy | Images accepted at 90% confidence | Accuracy on accepted |
 |:---:|:---:|:---:|
 | **0.881** | **63%** | **99.2%** |
+
+### [Nuclei counter: watershed vs Cellpose](https://github.com/shubhranshu-chaturvedi/cell-counter)
+Counting nuclei in a public microscopy image with watershed and Cellpose, checked against my own hand counts of two quarters of the image. Over both quarters Cellpose was off by 1 cell in total and watershed by 10.
 
 ## Research experience
 | Area | Work |
