@@ -14,7 +14,7 @@ Integrated M.Sc. Biochemistry graduate (Central University of Rajasthan, 2026). 
 
 ## Featured learning project
 ### [Blood cell classifier with confidence-based review](https://github.com/shubhranshu-chaturvedi/blood-cell-classifier)
-A small CNN (PyTorch) on the public BloodMNIST dataset, built with AI guidance.
+A small CNN (PyTorch) on the public BloodMNIST dataset.
 
 | Test balanced accuracy | Images accepted at 90% confidence | Accuracy on accepted |
 |:---:|:---:|:---:|
